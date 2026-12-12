@@ -3,17 +3,19 @@ class_name AbstractPlayer
 
 # TODO for the player:
 # 0. Organize todo list into player, ui, etc.
-# 2. Recreate player hitbox
 # 6. Make some of the state machine code nicer
 # 8. Verify whether movement code is executed also whilst drilling (i dont think it is)
 # 10. Steam particles resolution too low compared to flash. Use svg?
 # 11. Generalize RNG into objects
 # 12. Are the chunks properly aligned when spawning when drilling to the side?
-# 13. Fix chunk colors. They look like-a shit
+# 13. Fix chunk colors for lava + fine-tuning colors
+
+# ?. Check that hitboxes of player are sufficient for Satan fight (aka does Satan hit you when you should not have been hit)
 
 # BUG: Drill down immediately after digging sideways with nothing beneath you causes bad shit
 # BUG: Landing and going in the opposite direction before the animation is finished causes moonwalking. Micheal Jackson ahh behavior
 # BUG: Drilling down very deep can cause player to not move down at all whilst drilling
+# BUG: If you fly left/right-upward into a corner and release up, it takes wayy longer to fall down than it should.
 
 enum DigDirection {
 	SIDE,

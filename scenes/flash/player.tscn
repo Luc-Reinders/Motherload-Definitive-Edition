@@ -700,7 +700,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_dlmcl"]
-size = Vector2(40, 40)
+size = Vector2(42, 42)
 
 [node name="Player" type="CharacterBody2D" unique_id=25987061 node_paths=PackedStringArray("anim_sprite", "collision_shape", "state_machine")]
 script = ExtResource("2_e6gx8")
@@ -712,7 +712,7 @@ chunk_scene = ExtResource("3_velq2")
 pod_mass = 198
 
 [node name="AnimatedSprite" type="AnimatedSprite2D" parent="." unique_id=1141550430]
-position = Vector2(0, -8)
+position = Vector2(0, -4)
 sprite_frames = SubResource("SpriteFrames_31cv2")
 animation = &"move"
 autoplay = "move"
